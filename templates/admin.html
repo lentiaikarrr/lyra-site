@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Админ-панель LYRA</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 40px; background: #f5f0eb; }
+        h1, h2 { color: #1a1a1a; }
+        table { width: 100%; border-collapse: collapse; background: #fff; margin-bottom: 40px; }
+        th, td { padding: 12px; border: 1px solid #ddd; text-align: left; font-size: 14px; }
+        th { background: #1a1a1a; color: #fff; }
+        tr:nth-child(even) { background: #fafafa; }
+        ul { background: #fff; padding: 20px 40px; border: 1px solid #ddd; }
+        .back { display: inline-block; margin-bottom: 20px; color: #8b7355; }
+    </style>
+</head>
+<body>
+    <a href="{{ url_for('index') }}" class="back">← На главную</a>
+    <h1>Заявки</h1>
+    {% if requests %}
+    <table>
+        <tr>
+            <th>ID</th><th>Имя</th><th>Телефон</th>
+            <th>Комментарий</th><th>Статус</th><th>Дата</th>
+        </tr>
+        {% for r in requests %}
+        <tr>
+            <td>{{ r.id }}</td>
+            <td>{{ r.name }}</td>
+            <td>{{ r.phone }}</td>
+            <td>{{ r.comment }}</td>
+            <td>{{ r.status }}</td>
+            <td>{{ r.created_at }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    {% else %}
+    <p>Заявок пока нет.</p>
+    {% endif %}
+
+    <h2>Подписчики рассылки</h2>
+    {% if subscribers %}
+    <ul>
+        {% for s in subscribers %}
+        <li>{{ s.email }} — {{ s.created_at }}</li>
+        {% endfor %}
+    </ul>
+    {% else %}
+    <p>Подписчиков пока нет.</p>
+    {% endif %}
+</body>
+</html>

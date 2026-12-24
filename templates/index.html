@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LYRA | Интерьеры, которые вдохновляют</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+    <div class="hero__bg-left">
+        <img src="{{ url_for('static', filename='img/hero-left.jpg') }}" alt="">
+    </div>
+    <div class="hero__bg-right"></div>
+
+    <img class="hero__photo" src="{{ url_for('static', filename='img/hero-photo.jpg') }}" alt="">
+
+    <header class="header">
+        <a href="#" class="logo">lyra</a>
+        <nav class="nav">
+            <a href="#cases">кейсы</a>
+            <a href="#guarantees">гарантии</a>
+            <a href="#reviews">отзывы</a>
+            <a href="#contacts">контакты</a>
+            <button class="nav__btn" data-open-modal>
+                оставить заявку
+                <svg class="icon-arrow" width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M1 11L11 1M11 1H3M11 1V9" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <h1 class="hero__title">Интерьеры, которые вдохновляют</h1>
+
+    <p class="hero__subtitle">
+        Мы создаем уникальные пространства, отражающие ваш характер и образ жизни.
+        Более 10 лет опыта и десятки реализованных проектов.
+    </p>
+
+    <button class="btn btn--white hero__btn" data-open-modal>
+        ПОЛУЧИТЬ КОНСУЛЬТАЦИЮ
+        <svg class="icon-arrow icon-arrow--dark" width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M1 11L11 1M11 1H3M11 1V9" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </button>
+</section>
+
+<!-- ============ WHY ============ -->
+<section class="why" id="guarantees">
+    <div class="why__head">
+        <h2 class="section-title">Почему мы?</h2>
+    </div>
+
+    <div class="why__content">
+        <div class="why__label">Преимущества</div>
+
+        <div class="why__grid">
+            <div class="why__item">
+                <div class="why__item-head">
+                    <h3>Индивидуальный подход</h3>
+                    <span>01</span>
+                </div>
+                <p>Каждый проект — отражение<br>вашей личности и стиля</p>
+            </div>
+
+            <div class="why__item">
+                <div class="why__item-head">
+                    <h3>Современные решения</h3>
+                    <span>02</span>
+                </div>
+                <p>Используем актуальные тренды и проверенные технологии</p>
+            </div>
+
+            <div class="why__item">
+                <div class="why__item-head">
+                    <h3>Полное <br>сопровождение</h3>
+                    <span>03</span>
+                </div>
+                <p>От идеи до готового интерьера <br>— мы рядом на каждом этапе</p>
+            </div>
+
+            <div class="why__item">
+                <div class="why__item-head">
+                    <h3>Гарантия<br>прозрачности</h3>
+                    <span>04</span>
+                </div>
+                <p>Четкие сметы и договор<br>без скрытых расходов</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ GET ============ -->
+<section class="get">
+    <div class="get__left">
+        <img src="{{ url_for('static', filename='img/get-left.jpg') }}" alt="">
+    </div>
+    <div class="get__right">
+        <div class="get__inner">
+            <div class="get__thumbs">
+                <img src="{{ url_for('static', filename='img/thumb-1.jpg') }}" alt="">
+                <img src="{{ url_for('static', filename='img/thumb-2.jpg') }}" alt="">
+                <img src="{{ url_for('static', filename='img/thumb-3.jpg') }}" alt="">
+                <img src="{{ url_for('static', filename='img/thumb-4.jpg') }}" alt="">
+            </div>
+            <div class="get__text">
+                <div class="get__label">Что вы получите<br>с нами</div>
+                <div class="get__text-inner">
+                    <h2 class="get__title">Не просто дизайн, а атмосферу, <br>в которой хочется жить</h2>
+                    <div class="get__pagination">
+                        <span class="active">01</span>
+                        <span>02</span>
+                        <span>03</span>
+                        <span>04</span>
+                        <span>05</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ CASES ============ -->
+<section class="cases" id="cases">
+    <div class="cases__head">
+        <div class="cases__title-wrap">
+            <h2 class="section-title">Кейсы</h2>
+            <span class="cases__count">53</span>
+        </div>
+        <button class="link-btn">
+            смотреть все
+            <svg class="icon-arrow icon-arrow--dark" width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M1 11L11 1M11 1H3M11 1V9" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </button>
+    </div>
+
+    <div class="cases__grid">
+        <div class="case case--1">
+            <span class="case__num">01</span>
+            <img src="{{ url_for('static', filename='img/case-1.jpg') }}" alt="">
+            <p>Минималистичный лофт в центре москвы</p>
+        </div>
+        <div class="case case--2">
+            <span class="case__num">02</span>
+            <img src="{{ url_for('static', filename='img/case-2.jpg') }}" alt="">
+            <p>Уютная скандинавская квартира <br>для молодой семьи</p>
+        </div>
+        <div class="case case--3">
+            <span class="case__num">03</span>
+            <img src="{{ url_for('static', filename='img/case-3.jpg') }}" alt="">
+            <p>Функциональная малогабаритная студия</p>
+        </div>
+        <div class="case case--4">
+            <span class="case__num">04</span>
+            <img src="{{ url_for('static', filename='img/case-4.jpg') }}" alt="">
+            <p>Современная классика<br>в сталинской высотке</p>
+        </div>
+        <div class="case case--5">
+            <span class="case__num">05</span>
+            <img src="{{ url_for('static', filename='img/case-5.jpg') }}" alt="">
+            <p>Арт-деко пентхаус с панорамными видами</p>
+        </div>
+        <div class="case case--6">
+            <span class="case__num">06</span>
+            <img src="{{ url_for('static', filename='img/case-6.jpg') }}" alt="">
+            <p>Эко-лофт с натуральными материалами</p>
+        </div>
+        <div class="case case--7">
+            <span class="case__num">07</span>
+            <img src="{{ url_for('static', filename='img/case-7.jpg') }}" alt="">
+            <p>Семейное таунхаусное гнездо<br>за городом</p>
+        </div>
+    </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section class="reviews" id="reviews">
+    <div class="reviews__head">
+        <h2 class="section-title">отзывы</h2>
+        <div class="reviews__arrows">
+            <button class="arrow arrow--prev" aria-label="Предыдущий отзыв">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M9 2L4 7L9 12" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+            <button class="arrow arrow--next" aria-label="Следующий отзыв">
+                <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M5 2L10 7L5 12" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <div class="reviews__list">
+        <div class="review">
+            <div class="review__inner">
+                <div class="review__name">Анна Иванова</div>
+                <div class="review__city">г. Москва</div>
+                <p class="review__text">Очень понравился подход: слушают клиента, предлагают классные решения, всё в срок!</p>
+                <button class="review__link">
+                    ОТКРЫТЬ ПРОЕКТ
+                    <svg class="icon-arrow" width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M1 11L11 1M11 1H3M11 1V9" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="review">
+            <div class="review__inner">
+                <div class="review__name">Дмитрий Петров</div>
+                <div class="review__city">г. Санкт-Петербург</div>
+                <p class="review__text">Профессионалы своего дела. Результат превзошёл все ожидания!</p>
+                <button class="review__link">
+                    ОТКРЫТЬ ПРОЕКТ
+                    <svg class="icon-arrow" width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M1 11L11 1M11 1H3M11 1V9" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="review">
+            <div class="review__inner">
+                <div class="review__name">Елена Смирнова</div>
+                <div class="review__city">г. Казань</div>
+                <p class="review__text">Сделали ремонт точно в срок и точно по смете. Рекомендую!</p>
+                <button class="review__link">
+                    ОТКРЫТЬ ПРОЕКТ
+                    <svg class="icon-arrow" width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M1 11L11 1M11 1H3M11 1V9" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="cta">
+    <div class="cta__content">
+        <div class="cta__row">
+            <h2 class="cta__title">Готовы</h2>
+            <span class="cta__line"></span>
+            <h2 class="cta__title">к изменениям?</h2>
+        </div>
+        <h2 class="cta__title cta__title--full">Сделайте первый</h2>
+        <div class="cta__bottom">
+            <span class="cta__label">первый шаг</span>
+            <h2 class="cta__title">шаг к дому мечты</h2>
+        </div>
+    </div>
+    <button class="link-btn link-btn--white cta__btn" data-open-modal>
+        НАЧАТЬ ПРОЕКТ
+        <svg class="icon-arrow" width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M1 11L11 1M11 1H3M11 1V9" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </button>
+</section>
+
+<!-- ============ FORM ============ -->
+<section class="form-section" id="contacts">
+    <div class="form-section__left">
+        <img src="{{ url_for('static', filename='img/form-left.jpg') }}" alt="">
+    </div>
+    <div class="form-section__right">
+        <span class="form-section__label">ЗАЯВКА</span>
+        <h2 class="form-section__title">ОСТАВЬТЕ ЗАЯВКУ</h2>
+        <form class="form" method="POST" action="{{ url_for('submit_request') }}">
+            <input type="text" name="name" placeholder="ВАШЕ ИМЯ" required>
+            <input type="tel" name="phone" placeholder="НОМЕР ТЕЛЕФОНА" required>
+            <textarea name="comment" placeholder="комментарий" rows="2"></textarea>
+            <button type="submit" class="btn btn--dark">
+                ОТПРАВИТЬ ЗАЯВКУ
+                <svg class="icon-arrow" width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M1 11L11 1M11 1H3M11 1V9" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </form>
+    </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+    <div class="footer__top">
+        <div class="footer__col">
+            <div class="footer__phone">+7 (XXX) XXX-XX-XX</div>
+            <div class="footer__email">info@designstudio.ru</div>
+            <div class="footer__socials">
+                <a href="#" aria-label="Telegram">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M21.5 3.5L2.5 11L9 13.5L11.5 20.5L14.5 14L20 18L21.5 3.5Z" stroke="white" stroke-width="1.5" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+                <a href="#" aria-label="WhatsApp">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 21C16.9706 21 21 16.9706 21 12C21 7.02944 16.9706 3 12 3C7.02944 3 3 7.02944 3 12C3 13.8 3.5 15.5 4.5 17L3 21L7 19.5C8.5 20.5 10.2 21 12 21Z" stroke="white" stroke-width="1.5" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="footer__col footer__col--right">
+            <p class="footer__text">Подпишись на нашу рассылку и узнавайте первыми об акциях и скидках</p>
+            <form method="POST" action="{{ url_for('subscribe') }}" class="footer__form">
+                <input type="email" name="email" placeholder="ВАШ EMAIL" required>
+            </form>
+            <div class="footer__brand">LYRA | Интерьеры, которые вдохновляют</div>
+        </div>
+    </div>
+</footer>
+
+<!-- ============ MODAL ============ -->
+<div class="modal" id="modal">
+    <div class="modal__overlay" data-close-modal></div>
+    <div class="modal__content">
+        <button class="modal__close" data-close-modal>×</button>
+        <h2>Оставьте заявку</h2>
+        <form class="form" method="POST" action="{{ url_for('submit_request') }}">
+            <input type="text" name="name" placeholder="ВАШЕ ИМЯ" required>
+            <input type="tel" name="phone" placeholder="НОМЕР ТЕЛЕФОНА" required>
+            <textarea name="comment" placeholder="комментарий" rows="2"></textarea>
+            <button type="submit" class="btn btn--dark">
+                ОТПРАВИТЬ ЗАЯВКУ
+                <svg class="icon-arrow" width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M1 11L11 1M11 1H3M11 1V9" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </form>
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
